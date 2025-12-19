@@ -1,5 +1,4 @@
 from setuptools import find_packages, setup
-from setuptools import setup
 
 package_name = 'my_py_pkg'
 
@@ -25,7 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            "test_node = my_py_pkg.my_first_node:main"
+            "test_node = my_py_pkg.my_first_node:main"
         ],
     },
 )
